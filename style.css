@@ -1,0 +1,80 @@
+.game{
+    width: 90vw;
+    max-width: 400px;
+    text-align: center;
+    font-family: system-ui;
+    color:wheat;
+    margin: auto;
+    font-weight: 500;
+}
+
+.title{
+    background: rgb(69, 144, 150);
+    padding: 5px 0;
+    margin: 5px 0;
+}
+span{
+    color:antiquewhite;
+}
+.square{
+    aspect-ratio: 1/1;
+    display: flex; justify-content: center; 
+    align-items: center;
+    background: rgb(69, 144, 150);
+    font-size: clamp(2rem, 12vw,4rem);
+}
+.square:hover{
+    background: #334046;
+    cursor: pointer;
+}
+.board{
+    display: grid;
+    grid-template-columns: repeat(
+        3, 1fr
+    );
+    gap: 8px
+}
+.controls, .scoreboard{
+
+    background: #334046;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.controls input {
+    width: 50px;
+    padding: 5px;
+    text-align: center;
+    font-weight: bold;
+    border: none;
+    border-radius: 3px;
+}
+
+.controls button {
+    background: rgb(69, 144, 150);
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 3px;
+}
+
+.controls button:hover {
+    background: rgb(55, 118, 123);
+}
+
+.scores {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 8px;
+    font-size: 18px;
+}
+
+.controls select{
+    padding: 5px;
+    border-radius: 3px; 
+    font-weight: bold;
+}

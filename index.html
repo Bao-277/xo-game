@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang = "en">
+    <head>
+        <meta charset="UTF-8">
+        <title>X O Game</title>
+        <link rel="stylesheet" href="style.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    </head>
+    <body>
+       
+        <div class = "game">
+            <div class="title"><span>X O</span> GAME</div> 
+            <div class = "controls">
+                <select id="modeSelect" onchange="startNewMatch()">
+                    <option value="pvp">2 players</option>
+                    <option value="ai">vs computer</option>
+                </select>
+                <label>Rounds:</label>
+                <input type="number" id="roundsInput" value="3" min="1" max="20">
+                <button onclick="startNewMatch()">Start Match</button>
+            </div>
+
+            <div class ="board">
+            <div class="square" id="item1" onclick="game(this.id)"></div>
+            <div class="square" id="item2" onclick="game(this.id)" ></div>
+            <div class="square" id="item3" onclick="game(this.id)" ></div>
+
+            <div class="square" id="item4" onclick="game(this.id)"></div>
+            <div class="square" id="item5" onclick="game(this.id)"></div>
+            <div class="square" id="item6" onclick="game(this.id)" ></div>
+
+            <div class="square" id="item7" onclick="game(this.id)"></div>
+            <div class="square" id="item8" onclick="game(this.id)" ></div>
+            <div class="square" id="item9" onclick="game(this.id)" ></div>
+        </div>  
+
+        <div class="scoreboard">
+            <div>Round: <span id="roundDisplay">1 / 3</span></div>
+            <div class="scores">
+                <span>X: <b id="xScore">0</b></span>
+                <span>Draw: <b id="drawScore">0</b></span>
+                <span>O: <b id="oScore">0</b></span>
+            </div>
+        </div>
+
+       </div>
+
+        <script src="main.js"></script>
+    </body>
+</html>
